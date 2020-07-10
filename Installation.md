@@ -23,4 +23,4 @@ Finally run in background
 nohup ./mycrypto.sh &
 ```
 
-> Program exit after sell or buy operation complete, but if you need to kill the program, find PID with command `jobs` and run `kill YOUR_PID`
+> Program exits after sell or buy operation complete, but if you need to kill the program, find PID with command `jobs` and run `kill YOUR_PID`
